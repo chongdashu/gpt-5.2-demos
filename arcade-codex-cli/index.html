@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GPT‑5.2 Arcade Machine</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="room">
+      <section class="cabinet" aria-label="Arcade machine">
+        <header class="marquee">
+          <div class="marquee-inner">
+            <span>GPT‑5.2 ARCADE</span>
+            <span class="marquee-sub">Insert Coin • Press Enter</span>
+          </div>
+        </header>
+
+        <div class="screen-shell">
+          <canvas id="screen" width="800" height="600" aria-label="Game screen"></canvas>
+          <div class="crt"></div>
+        </div>
+
+        <div class="control-panel">
+          <div class="panel-left">
+            <div class="label">Game</div>
+            <div id="game-title" class="value">Menu</div>
+            <div class="label">Score</div>
+            <div id="score" class="value">0</div>
+            <div class="label">High</div>
+            <div id="high-score" class="value">0</div>
+          </div>
+
+          <div class="panel-right">
+            <div class="label">Instructions</div>
+            <div id="instructions" class="instructions"></div>
+            <div class="label">Keys</div>
+            <div class="keys">
+              <div><span class="keycap">↑↓←→</span> / <span class="keycap">WASD</span> move</div>
+              <div><span class="keycap">Space</span> action / shoot / launch</div>
+              <div><span class="keycap">Enter</span> start / confirm</div>
+              <div><span class="keycap">Esc</span> back to menu</div>
+              <div><span class="keycap">P</span> pause</div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="hint" id="hint">
+          Use ↑/↓ to pick a game, Enter to play.
+        </footer>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
+
